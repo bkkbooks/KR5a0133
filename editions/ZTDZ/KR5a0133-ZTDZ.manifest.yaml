@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0133/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0133/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太清真人絡命訣
+  date: '2015-08-28 23:38:04.059860'
+  source:
+    repository: kanripo
+    path: KR5a0133
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0133_000-ZTDZ.yaml, hash: 'sha256:e15912cfddcdbd020dddb4041d6ffaf84c6fb3a1972ad1703f5957884fa012e7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0133_000-ZTDZ.markers.yaml, hash: 'sha256:5dce135aae8e648a360fe9463d5eba05d0ac2805009ba373132701e8be82ce6e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0133_SJB_000-020871a
+    span:
+    - body
+    - 0
+    - 2887
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:7271662ff833ad9ea24202ff831e0444f5e26e73e76b35c5261e76d74478407c
